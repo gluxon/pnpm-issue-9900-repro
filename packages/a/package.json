@@ -1,0 +1,9 @@
+{
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "catalog:"
+  },
+  "dependencies": {
+    "react-is": "19.0.0"
+  }
+}
